@@ -6,7 +6,7 @@ from collections import Counter
 
 
 
-def analyser(log):
+def analyser_user(log):
     counter = Counter()
     invalid_logins = []
 
