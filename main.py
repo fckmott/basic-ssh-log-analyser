@@ -1,8 +1,8 @@
 import sys
-from analyser import analyser
-
+from analyser import analyser_user
+from sentinel import brute
 
 log = sys.argv[1]
 
 
-dados = analyser(log)
+dados = brute(log)
